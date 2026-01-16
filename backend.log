@@ -1,0 +1,4 @@
+nohup: ignoring input
+Server running on http://localhost:5000
+MySQL connected ✅
+Added userId column to todos
